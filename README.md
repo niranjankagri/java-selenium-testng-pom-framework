@@ -102,7 +102,8 @@ Step by step:
 
 1. **Suite file.** `testng.xml` runs all 4 tests; `groupsTestng.xml` selects them by group;
    `ReportDemoSuite.xml` adds the demo failure and skip. All three register the listener.
-2. **Configuration.** `PropertyLoader` reads `config.properties`; a `-D` value with the same key wins.
+2. **Configuration.** `PropertyLoader` reads `config.properties` from the classpath (so an IDE run from
+   another folder finds it too); a missing file stops the run with its name; a `-D` value with the same key wins.
 3. **Browser.** `BaseClass.createDriver()` starts Chrome, Firefox or Edge, headless at 1920x1080 if
    asked, and opens the login page.
 4. **Tests and pages.** The tests only call page methods (`loginPage.enterUsername(...)`); the pages
