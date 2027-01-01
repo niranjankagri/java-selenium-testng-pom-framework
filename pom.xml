@@ -28,13 +28,13 @@
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
-            <version>4.54.0</version>
+            <version>4.55.0</version>
         </dependency>
         <!-- Test runner: groups, priorities, soft asserts, listeners -->
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
-            <version>7.12.0</version>
+            <version>7.13.0</version>
         </dependency>
         <!-- HTML report (Spark) with failure screenshots -->
         <dependency>
